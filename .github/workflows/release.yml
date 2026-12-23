@@ -169,7 +169,7 @@ jobs:
 
       - name: Install Linux cross toolchain
         if: matrix.cross == 'linux'
-        uses: taiki-e/setup-cross-toolchain-action@12b7ad4acfa95a1476779d6c06699b96ec1691f8
+        uses: taiki-e/setup-cross-toolchain-action@be8cad6b026df20e8391bf21ae06f34a569cf34a
         with:
           target: ${{ matrix.target }}
 
