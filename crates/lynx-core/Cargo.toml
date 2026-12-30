@@ -18,7 +18,7 @@ description = "Internal engine for Lynx: discovery, indexing, retrieval, ranking
 blake3 = "1.8.5"
 serde = { version = "1.0.228", features = ["derive"] }
 thiserror = "2.0.18"
-walkdir = "2.5.0"
+walkdir = "3.0.0"
 
 lynx-embed.workspace = true
 lynx-parser.workspace = true
